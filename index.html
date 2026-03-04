@@ -31,8 +31,8 @@
 
 <body>
     <!-- Replace this URL with your actual deployed Streamlit Cloud URL (e.g. https://your-app-name.streamlit.app) -->
-    <!-- Note: Add /?embed=true to instantly hide Streamlit's top header bar! -->
-    <iframe src="https://dynami.streamlit.app/?embed=true" title="Dynamic Stock Viewer"
+    <!-- Appended embed_options=dark_theme to prevent Streamlit from reverting to a white background inside the iframe -->
+    <iframe src="https://dynami.streamlit.app/?embed=true&embed_options=dark_theme" title="Dynamic Stock Viewer"
         allow="fullscreen; clipboard-read; clipboard-write; autoplay">
     </iframe>
 </body>
