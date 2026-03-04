@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dynamic Stock Viewer</title>
+    <style>
+        body,
+        html {
+            margin: 0;
+            padding: 0;
+            height: 100%;
+            width: 100%;
+            overflow: hidden;
+            /* Prevents double scrollbars */
+            background-color: #0d1117;
+            /* Matches your Streamlit dark theme */
+        }
+
+        iframe {
+            width: 100vw;
+            height: 100vh;
+            border: none;
+            margin: 0;
+            padding: 0;
+            display: block;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Replace this URL with your actual deployed Streamlit Cloud URL (e.g. https://your-app-name.streamlit.app) -->
+    <!-- Note: Add /?embed=true to instantly hide Streamlit's top header bar! -->
+    <iframe src="https://dynami.streamlit.app/?embed=true" title="Dynamic Stock Viewer"
+        allow="fullscreen; clipboard-read; clipboard-write; autoplay">
+    </iframe>
+</body>
+
+</html>
